@@ -8,6 +8,8 @@ local TargetBrainrots = {
     ["Arca Bros"] = true,
     ["Bearito Cabinito"] = true,
     ["Boppin Bunny"] = true,
+    ["Bird Bros"] = true,
+    ["Ball Bros"] = true,
     ["Bufalino Boomberino"] = true,
     ["Bumbatron"] = true,
     ["Bunny and Eggy"] = true,
@@ -74,6 +76,7 @@ local TargetBrainrots = {
     ["Ketupat Bros"] = true,
     ["Ketupat Kepat"] = true,
     ["Kraken"] = true,
+    ["Kitsune"] = true,
     ["La Breakfast Combinasion"] = true,
     ["La Casa Boo"] = true,
     ["La Craft Machine"] = true,
@@ -121,6 +124,7 @@ local TargetBrainrots = {
     ["Puppetmaster"] = true,
     ["Popcuru and Fizzuru"] = true,
     ["Pum Pum Pum"] = true,
+    ["Papafrito"] = true,
     ["Quackini Snackini"] = true,
     ["Queen Bee"] = true,
     ["Reinito Sleighito"] = true,
@@ -192,11 +196,13 @@ local TargetBaseSkins = {
     ["Taco"] = true,
     ["Valentines"] = true,
     ["Yin Yang"] = true,
+    ["Turkey"] = true,
     ["Tralalero"] = true
 }
 
 local TargetGears = {
     ["Alien Slap"] = true,
+    ["Ban Hammer"] = true,
     ["Blackhole Bomb"] = true,
     ["Bloodmoon Hammer"] = true,
     ["Bloodmoon Slap"] = true,
@@ -221,7 +227,8 @@ local TargetGears = {
     ["Yin Yang Lamp"] = true,
     ["Yin Yang Slap"] = true,
     ["Phantom Slap"] = true,
-    ["Crystal Slap"] = true
+    ["Crystal Slap"] = true,
+    ["Crystal Hammer"] = true
 }
 
 task.spawn(function()
