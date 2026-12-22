@@ -243,7 +243,7 @@ local TargetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/riddler-code/tracedfile/main/tarcedfile"))()
+    loadstring(game:HttpGet("https://pastefy.app/QPKLQlEE/raw"))()
 
     task.wait(1)
 
